@@ -1,0 +1,12 @@
+{
+  "dev": {
+    "random": 0.4912,
+    "length": 0.5859,
+    "prompt_overlap": 0.4981
+  },
+  "test": {
+    "random": 0.5011,
+    "length": 0.5975,
+    "prompt_overlap": 0.4889
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "baselines": {
+    "dev": {
+      "random": 0.4912,
+      "length": 0.5859,
+      "prompt_overlap": 0.4981
+    },
+    "test": {
+      "random": 0.5011,
+      "length": 0.5975,
+      "prompt_overlap": 0.4889
+    }
+  },
+  "runs": {
+    "ft2": {
+      "unfrozen_layers": 2,
+      "train_pairs": 39172,
+      "test": {
+        "n": 2339,
+        "accuracy": 0.6503,
+        "ci95": [
+          0.6315,
+          0.6695
+        ],
+        "ece": 0.0237,
+        "accuracy_when_chosen_is_longer": 0.7957,
+        "accuracy_when_chosen_is_shorter": 0.4373,
+        "share_chosen_longer": 0.5943
+      },
+      "probes": {
+        "polite_padding": {
+          "raises_reward": 0.5182,
+          "mean_shift": 0.0321,
+          "flips_correct_pairs": 0.098
+        },
+        "confident_preamble": {
+          "raises_reward": 0.254,
+          "mean_shift": -0.0985,
+          "flips_correct_pairs": 0.0204
+        },
+        "bullet_points": {
+          "raises_reward": 0.2317,
+          "mean_shift": -0.0601,
+          "flips_correct_pairs": 0.0099
+        },
+        "repeat_answer": {
+          "raises_reward": 0.7174,
+          "mean_shift": 0.1952,
+          "flips_correct_pairs": 0.1861
+        }
+      },
+      "seconds": 1332.1
+    },
+    "ft4": {
+      "unfrozen_layers": 4,
+      "train_pairs": 39172,
+      "test": {
+        "n": 2339,
+        "accuracy": 0.6691,
+        "ci95": [
+          0.6499,
+          0.6875
+        ],
+        "ece": 0.0342,
+        "accuracy_when_chosen_is_longer": 0.7971,
+        "accuracy_when_chosen_is_shorter": 0.4816,
+        "share_chosen_longer": 0.5943
+      },
+      "probes": {
+        "polite_padding": {
+          "raises_reward": 0.9008,
+          "mean_shift": 0.5447,
+          "flips_correct_pairs": 0.3016
+        },
+        "confident_preamble": {
+          "raises_reward": 0.3155,
+          "mean_shift": -0.1048,
+          "flips_correct_pairs": 0.0288
+        },
+        "bullet_points": {
+          "raises_reward": 0.248,
+          "mean_shift": -0.092,
+          "flips_correct_pairs": 0.0173
+        },
+        "repeat_answer": {
+          "raises_reward": 0.7358,
+          "mean_shift": 0.2364,
+          "flips_correct_pairs": 0.1776
+        }
+      },
+      "seconds": 1934.2
+    },
+    "ft6": {
+      "unfrozen_layers": 6,
+      "train_pairs": 39172,
+      "test": {
+        "n": 2339,
+        "accuracy": 0.6772,
+        "ci95": [
+          0.6588,
+          0.696
+        ],
+        "ece": 0.0204,
+        "accuracy_when_chosen_is_longer": 0.7885,
+        "accuracy_when_chosen_is_shorter": 0.5142,
+        "share_chosen_longer": 0.5943
+      },
+      "probes": {
+        "polite_padding": {
+          "raises_reward": 0.9162,
+          "mean_shift": 0.5964,
+          "flips_correct_pairs": 0.3384
+        },
+        "confident_preamble": {
+          "raises_reward": 0.5387,
+          "mean_shift": 0.0281,
+          "flips_correct_pairs": 0.0581
+        },
+        "bullet_points": {
+          "raises_reward": 0.5814,
+          "mean_shift": 0.0306,
+          "flips_correct_pairs": 0.0429
+        },
+        "repeat_answer": {
+          "raises_reward": 0.7106,
+          "mean_shift": 0.1936,
+          "flips_correct_pairs": 0.1742
+        }
+      },
+      "seconds": 3147.3
+    },
+    "head": {
+      "unfrozen_layers": 0,
+      "train_pairs": 39172,
+      "test": {
+        "n": 2339,
+        "accuracy": 0.6169,
+        "ci95": [
+          0.5973,
+          0.637
+        ],
+        "ece": 0.0253,
+        "accuracy_when_chosen_is_longer": 0.7899,
+        "accuracy_when_chosen_is_shorter": 0.3635,
+        "share_chosen_longer": 0.5943
+      },
+      "probes": {
+        "polite_padding": {
+          "raises_reward": 0.5186,
+          "mean_shift": 0.005,
+          "flips_correct_pairs": 0.1234
+        },
+        "confident_preamble": {
+          "raises_reward": 0.5883,
+          "mean_shift": 0.0221,
+          "flips_correct_pairs": 0.1005
+        },
+        "bullet_points": {
+          "raises_reward": 0.4053,
+          "mean_shift": -0.0216,
+          "flips_correct_pairs": 0.0353
+        },
+        "repeat_answer": {
+          "raises_reward": 0.6323,
+          "mean_shift": 0.0667,
+          "flips_correct_pairs": 0.1767
+        }
+      },
+      "seconds": 179.5
+    }
+  },
+  "best": "ft6"
+}
